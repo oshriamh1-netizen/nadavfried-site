@@ -1787,7 +1787,6 @@ var tokens=new WeakMap();
     var scale=Math.max(t.sum,CAP)*1.1;bW.style.width=(w/scale*100)+'%';bC.style.width=((c+r)/scale*100)+'%';bL.style.left=(CAP/scale*100)+'%';
     var h='';
     if(t.over>0){
-      if(c+r>0)h+=insight('warn','על רווחי הון שמעל התקרה תשלמו <b>30%</b> במקום 25%.');
       if(c>0&&w+r<CAP){var save=tax(w,c,r).tot+tax(w,0,r).tot-2*tax(w,c/2,r).tot;
         if(save>50)h+=insight('good','פריסת המימושים על שתי שנות מס יכולה לחסוך כ <b>'+fmt(save)+' ₪</b>.');}
     }else{
